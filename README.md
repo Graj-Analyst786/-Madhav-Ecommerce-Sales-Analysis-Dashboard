@@ -70,6 +70,7 @@ The objective of this project is to:
 📈 Dashboard Features
 
 The interactive dashboard includes:
+Link: https://app.powerbi.com/view?r=eyJrIjoiNTU0ODBjZDgtNmVmMy00NGYyLWE4MDMtNTIzZWI2MjBkZjliIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9
 
 - KPI Cards
 - State-wise Sales Analysis
